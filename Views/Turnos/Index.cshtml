@@ -42,6 +42,10 @@ else
                         <input type="hidden" name="id" value="@t.Id" />
                         <button type="submit">Cancelar</button>
                     </form>
+                    <form action='@Url.Action("Modificar", "Turnos")' method="post" style="display:inline;">
+                        <input type="hidden" name="id" value="@t.Id" />
+                        <button type="submit">Modificar Fecha</button>
+                    </form>
                 </td>
             </tr>
         }

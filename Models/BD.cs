@@ -13,7 +13,7 @@ private static string connectionString = @"Server=localhost;Database=TurnosDB;In
         List<Turno> turnos = new List<Turno>();
         using(SqlConnection connection = new SqlConnection(connectionString))
         {
-            string query = "SELECT FechaHora, NombreCliente, Servicio, Estado FROM Turnos ORDER BY FechaHora ASC";
+            string query = "SELECT * FROM Turnos ORDER BY FechaHora ASC";
             turnos = connection.Query<Turno>(query).ToList();
         }
         return turnos;
@@ -30,10 +30,20 @@ private static string connectionString = @"Server=localhost;Database=TurnosDB;In
     }
 
 
-    public static int CambiarEstado(int id, string nuevoEstado)
+    public static void CambiarEstado(int id, string nuevoEstado)
     {
-        // TODO
-
-        throw new NotImplementedException();
+        string query = "UPDATE Turnos SET Estado = @pNuevoEstado WHERE id=@pId";
+        using(SqlConnection connection = new SqlConnection(connectionString))
+        {
+            connection.Execute(query, new{ pId = id, pNuevoEstado = nuevoEstado} );
+        } 
+    }
+    public static void CambiarFecha(int id, DateTime FechaNueva)
+    {
+        string query = "UPDATE Turnos SET FechaHora = @pNuevaFecha WHERE id=@pId";
+        using(SqlConnection connection = new SqlConnection(connectionString))
+        {
+            connection.Execute(query, new{ pId = id, pNuevaFecha = FechaNueva} );
+        } 
     }
 }

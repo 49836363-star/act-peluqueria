@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Modificar Turnos";
+    var turnos = ViewBag.turnos as List<Turno>;
+}
+
+<h1>Modificar Turnos</h1>
+
+<form action='@Url.Action("CambiarFecha", "Turnos")' method="post">
+    <div>
+        <label>Fecha y Hora</label><br />
+        <input type="datetime-local" name="FechaNueva"/>
+    </div>
+    <input type="hidden" name="id" value="@ViewBag.Id"/>
+    <br/>
+    <button type="submit"> Guardar </button>
+</form>

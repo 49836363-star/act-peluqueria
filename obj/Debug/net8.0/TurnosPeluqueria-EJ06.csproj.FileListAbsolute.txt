@@ -77,3 +77,4 @@ Z:\4°\programacion\TurnosPeluqueria-EJ06\obj\Debug\net8.0\staticwebassets.build
 Z:\4°\programacion\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPe.F0F9AE93.Up2Date
 Z:\4°\programacion\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPeluqueria-EJ06.genruntimeconfig.cache
 Z:\4°\programacion\TurnosPeluqueria-EJ06\obj\Debug\net8.0\ref\TurnosPeluqueria-EJ06.dll
+Z:\4°\programacion\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPeluqueria-EJ06.sourcelink.json
